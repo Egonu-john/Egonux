@@ -182,6 +182,16 @@ export default function NexusCommandCenter() {
                 <div className={styles.statusList}>{statusItems.map((item) => <div className={styles.statusItem} key={item.name}><span className={styles[item.tone]}>{item.status}</span><strong>{item.name}</strong><small>{item.note}</small></div>)}</div>
               </article>
               <article className={styles.sideCard}>
+                <p className={styles.eyebrow}>LEARNING ENGINE · PROGRAMME CONTINUITY</p><h2>Programmes continue. Nexus supports them.</h2>
+                <p>Existing approved EGONUX programmes remain the source of truth for schedules, numbering, curriculum, assessments and learning objectives.</p>
+                <div className={styles.statusList}>
+                  <div className={styles.statusItem}><span className={styles.good}>Preserved</span><strong>Ongoing and approved programmes</strong><small>No automatic cancellation, replacement, renumbering or rescheduling.</small></div>
+                  <div className={styles.statusItem}><span className={styles.work}>Integrated</span><strong>Learning delivery and progress</strong><small>Nexus provides the digital pathway for lessons, assessments and progress tracking.</small></div>
+                  <div className={styles.statusItem}><span className={styles.locked}>Approval required</span><strong>Programme changes</strong><small>Content, objectives, sequence, calendar and assessment changes require separate authorized approval and an audit record.</small></div>
+                </div>
+              </article>
+
+              <article className={styles.sideCard}>
                 <p className={styles.eyebrow}>FOUR OPERATING PLANES</p><h2>One governed foundation</h2>
                 <ol className={styles.planes}><li><b>01</b><span><strong>Experience</strong><small>Member, vendor, agent, instructor, admin and Founder surfaces</small></span></li><li><b>02</b><span><strong>Six core engines</strong><small>Reusable institutional product capabilities</small></span></li><li><b>03</b><span><strong>Shared services</strong><small>Payments, events, search, messaging, rewards and APIs</small></span></li><li><b>04</b><span><strong>Trust & infrastructure</strong><small>Security, data, audit, AI governance and resilience</small></span></li></ol>
               </article>
