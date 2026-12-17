@@ -2,9 +2,9 @@ name: EGONUX ANOSA Continuous Integration & Release Gates
 
 on:
   push:
-    branches: [ main, feature/* ]
+    branches: [ main, feature/*, feat/* ]
   pull_request:
-    branches: [ main ]
+    branches: [ main, feature/phase-0-repository-integrity ]
 
 jobs:
   verify-build-and-security:
