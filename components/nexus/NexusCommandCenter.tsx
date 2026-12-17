@@ -118,9 +118,9 @@ export default function NexusCommandCenter() {
               <small>EGONUX</small>
               <b>NUX CORE</b>
             </div>
-            <span className={styles.node nodeOne}>ID</span><span className={styles.node nodeTwo}>W</span>
-            <span className={styles.node nodeThree}>M</span><span className={styles.node nodeFour}>L</span>
-            <span className={styles.node nodeFive}>C</span><span className={styles.node nodeSix}>AI</span>
+            <span className={`${styles.node} ${styles.nodeOne}`}>ID</span><span className={`${styles.node} ${styles.nodeTwo}`}>W</span>
+            <span className={`${styles.node} ${styles.nodeThree}`}>M</span><span className={`${styles.node} ${styles.nodeFour}`}>L</span>
+            <span className={`${styles.node} ${styles.nodeFive}`}>C</span><span className={`${styles.node} ${styles.nodeSix}`}>AI</span>
           </div>
         </section>
 
