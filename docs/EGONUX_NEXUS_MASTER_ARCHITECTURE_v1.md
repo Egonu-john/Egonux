@@ -94,6 +94,24 @@ Course enrollment → content access → lesson completion → assessment → in
 
 Evidence intake → integrity/schema validation → proposal and impact analysis → human review/decision → append-only evidence and audit → execution intent preparation → policy/approval gate → separately authorized execution adapter, if ever enabled. The current execution boundary remains locked. Evidence persistence does not authorize external execution.
 
+
+### 4.7 Existing-programme continuity pathway
+
+The EGONUX programme calendar, approved curriculum, programme numbering, schedules, assessments and learning objectives remain the authoritative source of truth. Nexus integrates with and presents these programmes; it does not replace, cancel, renumber, reschedule or rewrite them.
+
+Programme delivery pathway: approved programme registry/calendar → Learning Engine → lessons and learning resources → assessments and progress records → authorized Community/Identity projections → learning analytics. Integration must preserve each programme's stable identifier, version, approval state, schedule and historical records.
+
+Nexus must distinguish:
+- **Existing / ongoing:** already approved programmes continue under their current approved structure and schedule.
+- **Approved / scheduled:** approved programmes awaiting their scheduled delivery window.
+- **Proposed:** ideas or drafts that are not yet approved and must not appear as active commitments.
+- **Completed / archived:** historical records remain accessible according to retention policy and are not silently overwritten.
+
+### 4.8 Programme change governance
+
+Nexus may improve programme discovery, delivery, accessibility, progress tracking, assessments and analytics. Any change to an approved programme's content, learning objectives, sequence, numbering, schedule, assessment criteria or status requires a separately recorded approval from the authorized programme owner/Founder. Record the previous and new versions, reason, approver, effective date and audit evidence. Do not infer approval from a software release, UI update, recommendation or calendar synchronization.
+
+
 ## 5. Multi-tenant architecture
 
 Use a tenant-aware shared platform with explicit isolation boundaries and an upgrade path to dedicated deployments where risk, regulation, contract or scale requires them.
@@ -151,6 +169,7 @@ The /nexus experience is a responsive command environment with:
 - Searchable/filterable 20-domain directory.
 - Traditional/digital finance pathway explainer with explicit sandbox/locked state.
 - Progression panel with no fabricated personal metrics.
+- Programme continuity panel that reads approved programme records without changing their source schedule, numbering, curriculum or approval state.
 - Architecture evolution and verified implementation-status register.
 - Future roadmap with gate dependencies.
 - Keyboard navigation, visible focus, reduced-motion support, mobile layouts and semantic labels.
@@ -166,6 +185,7 @@ All displayed data is labeled as live, sandbox/demo, planned or locked. No fabri
 | Existing OS Enterprise MVP | Merged frontend-led product with sandbox/demo areas | Verify each route, service and security control |
 | ANOSA evidence integrity | Active engineering in repository | Tests, review and approved environment-specific gates |
 | Wallet permission lifecycle | Active scoped engineering | Tests, review and separate deployment approval |
+| Existing EGONUX programmes | Existing approved programmes remain authoritative | Read-only integration first; programme changes require separate owner/Founder approval and audit evidence |
 | Full multi-tenant enforcement | Architecture specification / implementation to verify | Tenant threat model, migrations, isolation tests, audit |
 | Provider-backed payments/mobile money | Planned / gated | Provider contract, technical certification, compliance and explicit authorization |
 | Regulated investment, lending, custody, digital assets | Future / locked | Legal classification, licensed partner, risk controls and explicit approval |
@@ -189,7 +209,7 @@ A gate is recorded with evidence and accountable owner. A design artifact cannot
 
 **Stage 3A — Experience shell:** build the responsive /nexus read-only command environment; connect only verified existing modules; show unavailable/planned/locked capabilities honestly.
 
-**Stage 3B — Engine integration:** integrate one engine at a time behind server-side policy, tests and feature flags. Reuse existing APIs; do not duplicate ledgers, identity stores or audit systems.
+**Stage 3B — Engine integration:** integrate one engine at a time behind server-side policy, tests and feature flags. Reuse existing APIs; do not duplicate ledgers, identity stores or audit systems. Learning integration is initially read-only against the authoritative programme registry/calendar; preserve approved programme content, schedules, numbering and assessments.
 
 **Stage 3C — Domain activation:** start with validated MVP domains and shared engines; activate additional domains only after domain-specific gates.
 
@@ -205,6 +225,7 @@ No production deployment, billing activation, provider activation, migration or 
 - Tenant isolation tests cover all data paths.
 - Sensitive operations fail closed and require explicit policy approval.
 - UI status labels match verified implementation evidence.
+- Existing approved programmes remain unchanged unless a separately approved, versioned and audited programme change is recorded.
 - Accessibility, responsive behavior, observability, backup/restore and incident runbooks are tested.
 - Preview is reviewed before any production release.
 
