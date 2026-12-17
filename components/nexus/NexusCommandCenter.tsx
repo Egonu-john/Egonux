@@ -110,8 +110,8 @@ export default function NexusCommandCenter() {
             <div className={styles.trustLine}><span>●</span> Security and governance boundaries remain active <b>·</b> Financial execution locked</div>
           </div>
           <div className={styles.globeStage} aria-label="Illustrative Nexus network">
-            <div className={styles.orbit orbitOne} />
-            <div className={styles.orbit orbitTwo} />
+            <div className={`${styles.orbit} ${styles.orbitOne}`} />
+            <div className={`${styles.orbit} ${styles.orbitTwo}`} />
             <div className={styles.globe}>
               <div className={styles.globeGrid} />
               <span className={styles.globeMark}>E</span>
